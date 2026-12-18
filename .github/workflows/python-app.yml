@@ -31,7 +31,7 @@ jobs:
     - name: Check with ruff and mypy
       run: |
         ruff check .
-        mypy
+        mypy .
     - name: Test with pytest
       run: |
         pytest
